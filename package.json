@@ -1,0 +1,40 @@
+{
+  "name": "kronos",
+  "version": "7.0.0",
+  "description": "Self-hosted Telegram AI assistant with tool calling, web search, voice messages, and more — powered by any OpenAI-compatible LLM",
+  "main": "bot.js",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JayTheProdigy16/kronos"
+  },
+  "keywords": [
+    "telegram-bot",
+    "llm",
+    "ai-assistant",
+    "local-llm",
+    "langchain",
+    "tool-calling",
+    "voice",
+    "tts",
+    "stt"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.0",
+    "@langchain/openai": "^0.4.0",
+    "@mozilla/readability": "^0.5.0",
+    "croner": "^8.0.0",
+    "dotenv": "^16.4.7",
+    "grammy": "^1.35.0",
+    "linkedom": "^0.18.0"
+  },
+  "optionalDependencies": {
+    "playwright-core": "^1.48.0"
+  }
+}

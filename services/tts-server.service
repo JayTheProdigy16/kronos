@@ -1,0 +1,13 @@
+[Unit]
+Description=Qwen3-TTS HTTP server
+After=network.target
+
+[Service]
+ExecStart=%h/miniconda3/envs/qwen3-tts/bin/python %h/kronos/tts-server.py
+WorkingDirectory=%h/kronos
+Restart=on-failure
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=default.target

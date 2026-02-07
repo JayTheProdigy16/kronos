@@ -1,0 +1,34 @@
+# Environment
+.env
+
+# Dependencies
+node_modules/
+
+# Sessions & user data
+sessions/
+*.session
+
+# Runtime data
+data/
+
+# Memory (user-specific)
+memory/MEMORY.md
+memory/.vectors.json
+
+# Media files
+*.oga
+*.wav
+*.ogg
+*.mp3
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*

@@ -1,0 +1,13 @@
+[Unit]
+Description=whisper.cpp HTTP server
+After=network.target
+
+[Service]
+ExecStart=%h/whisper.cpp/build/bin/whisper-server \
+  --model %h/whisper.cpp/models/ggml-small.bin \
+  --host 127.0.0.1 --port 8090
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
